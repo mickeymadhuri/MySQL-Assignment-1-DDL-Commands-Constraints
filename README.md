@@ -1,4 +1,6 @@
 # MySQL-Assignment-1-DDL-Commands-Constraints
+<img width="636" height="466" alt="Screenshot 2026-07-18 164640" src="https://github.com/user-attachments/assets/905e37f8-e00e-494d-866c-467def069d57" />
+
 By using SQL the table creation, Alteration, Renaming, Truncate and drop. Also used  different types of constriants 
 create database empolyee;
  CREATE TABLE Location (
